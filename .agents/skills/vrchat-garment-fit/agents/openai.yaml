@@ -1,4 +1,4 @@
 interface:
-  display_name: "VRChat 服装贴合工序"
-  short_description: "用原素体截面、蒙皮和同机位对照定位穿模，调整衣物与叠穿余量"
+  display_name: "VRChat 服装贴合与穿模排查"
+  short_description: "用 Unity 同姿势截面和遮挡图区分穿模、翻面与描边"
   default_prompt: "用 $vrchat-garment-fit 对照原素体、衣物和外层，按本次授权定位穿插、调整贴合并保留同机位对照。"

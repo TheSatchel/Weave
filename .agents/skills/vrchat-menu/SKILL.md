@@ -1,10 +1,12 @@
 ---
 name: vrchat-menu
-description: Design and debug VRChat Expressions Menus, radial controls, FX Animator and synced parameters. 用于 VRChat 轮盘分页、菜单图标、套装与单件联动、表情锁、面捕、OSC、百分比圆盘、256 位同步预算与旧存档迁移。
+description: Use for VRChat Expressions Menu design and debugging. Trace outfit toggles, FX Animator, face tracking and synced parameters. 用于表情菜单、轮盘分页与图标、换装联动、表情锁、面捕、OSC、百分比圆盘、256 位同步预算与存档迁移。表情メニューと同期設定。
 license: MITNC-1.0
 ---
 
-# VRChat 轮盘与参数
+# VRChat 表情菜单与轮盘
+
+[Weave](https://github.com/TheSatchel/Weave#安装技能包) · [English](https://github.com/TheSatchel/Weave/blob/main/docs/en.md) · [日本語](https://github.com/TheSatchel/Weave/blob/main/docs/ja.md)
 
 先确定要改的版本、实际场景和用户希望保留的入口。按[轮盘实例与排障](references/menu.md)处理具体问题。没有工程时可以画菜单树、推演状态和估算预算，明确哪些值属于示例。
 

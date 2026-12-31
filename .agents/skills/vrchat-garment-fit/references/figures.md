@@ -1,4 +1,6 @@
-# 从 Unity 取帧，画服装截面与遮挡图
+# VRChat 服装穿模排查，用 Unity 画截面与遮挡图
+
+[服装贴合技能](../SKILL.md) · [安装 Weave](https://github.com/TheSatchel/Weave#安装技能包)
 
 已有图片时直接拼图，已有线段表时直接绘图。只有需要新的姿势、切面或机位才打开 Unity。下面的命令从 **Weave 仓库根目录** 执行。若单独安装技能，把 `.agents/skills/vrchat-garment-fit` 换成实际技能目录，并在仓库外保存私人资料。
 

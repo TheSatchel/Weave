@@ -1,35 +1,35 @@
 # Weave
 
-**VRChat 角色制作技能包 · VRChat Avatar Skills for Codex**
+**VRChat 改模与角色制作技能包 · VRChat Avatar Skills for Codex**
 
-从一份可编辑的素体出发，在 Blender 里做衣服，到 Unity 里接上换装轮盘、表情和面捕。Weave 提供四个可以单独使用的 Agent Skills、中文入门教程和本地服装贴合工具。只想手工制作也可以直接读教程。
+简体中文 · [English quickstart](docs/en.md) · [日本語ガイド](docs/ja.md)
 
-[安装技能包](#安装技能包) · [安装环境](docs/install.md) · [寻找素体](docs/base-models.md) · [做第一件外套](docs/workflow.md) · [轮盘与同步](.agents/skills/vrchat-menu/references/menu.md) · [服装截面图](.agents/skills/vrchat-garment-fit/references/figures.md)
+Weave 提供四个可独立安装的 Agent Skills。用 Codex 接手已有的 VRChat Avatar，在 Blender 里制作衣服，在 Unity 里排查穿模，接上换装轮盘、表情菜单和面捕。手工制作也可以直接跟着教程做。
+
+[安装技能包](#安装技能包) · [安装 Blender、Unity 和 SDK](docs/install.md) · [寻找素体](docs/base-models.md) · [第一件能穿脱的外套](docs/workflow.md) · [换装与穿模排障](#换装与穿模排障)
 
 > **建议使用 6.3 Astra Ultra。** 在项目作者的制作测试中，平均每制作一个角色约消耗 **Pro500 每周额度的 5%–15%**。这是经验估算，实际用量会随制作范围、素材准备情况和返修轮数变化。
 
-## 第一次做角色
-
-1. **先在 Unity 里看到一个角色。** 按[安装指南](docs/install.md)装好 Unity Hub、VRChat 支持的编辑器和 Avatars SDK。在 Avatar 工程打开 `VRChat SDK → Samples → Avatar Dynamics Robot Avatar`。这一步不用买模型。要改网格、权重或衣片时，再安装 Blender。
-2. **选适合自己的素体。** [素体寻找指南](docs/base-models.md)提供 BOOTH、Jinxxy 和 VRoid Studio 入口、中日英搜索词及询问作者的模板。先弄清商品是否含本体、衣服下面的网格是否完整，以及允许怎样改造和使用。
-3. **做一个可以撤回的改动。** 跟着[第一件能穿脱的外套](docs/workflow.md)，从 Prefab 或已绑定的 FBX 开始。让袖子跟着手臂走，从菜单穿上外套，脱下时恢复内搭和体表。最后在本机预览。
-
 ## 安装技能包
 
-### 在现有项目中安装
+**直接下载**　从 [GitHub Releases](https://github.com/TheSatchel/Weave/releases/latest) 的 Assets 下载 `Weave-Codex-Skills.zip`。解压后把需要的 `vrchat-*` 文件夹放进项目的 `.agents/skills/`，例如 `.agents/skills/vrchat-menu/SKILL.md`。已有同名技能时先保留自己的修改。手动安装无需 npm。
 
-装有 [Node.js 和 npm](https://nodejs.org/) 时，在目标项目根目录打开终端。用 [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) 安装四个技能到当前项目。
+### 使用 Skills CLI
+
+装好 [Node.js 和 npm](https://nodejs.org/) 后，在使用 Codex 的项目根目录打开终端，运行以下命令安装四个技能。
 
 ```sh
 npx skills add TheSatchel/Weave --skill "*" -a codex
 ```
 
-只想先看清单，或只需要轮盘技能，可以分别使用下面两条命令。
+只想浏览清单时运行 `npx skills add TheSatchel/Weave --list`。也可以从下表选一条 [Skills CLI 命令](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)单独安装。
 
-```sh
-npx skills add TheSatchel/Weave --list
-npx skills add TheSatchel/Weave --skill vrchat-menu -a codex
-```
+| 想解决的问题 | 单项安装命令 |
+| --- | --- |
+| [VRChat 改模、素体与角色版本](.agents/skills/vrchat-avatar/SKILL.md) | `npx skills add TheSatchel/Weave --skill vrchat-avatar -a codex` |
+| [Blender 衣服制作、叠穿和换装](.agents/skills/vrchat-wardrobe/SKILL.md) | `npx skills add TheSatchel/Weave --skill vrchat-wardrobe -a codex` |
+| [Unity 服装贴合与穿模排查](.agents/skills/vrchat-garment-fit/SKILL.md) | `npx skills add TheSatchel/Weave --skill vrchat-garment-fit -a codex` |
+| [表情菜单、FX 和参数同步](.agents/skills/vrchat-menu/SKILL.md) | `npx skills add TheSatchel/Weave --skill vrchat-menu -a codex` |
 
 ### 下载完整工作流
 
@@ -42,16 +42,40 @@ cd Weave
 
 用 [Codex](https://developers.openai.com/codex/quickstart/) 打开包含本页和 `.agents/` 的目录。按 [Codex Skills 说明](https://developers.openai.com/codex/skills/)使用项目技能，在对话中输入 `$` 选择。完整仓库已包含四个技能，无需再执行安装命令。Unity Hub 打开的则是你自己的 Unity 工程。
 
-## 选一个技能开始
+## 第一次做 VRChat 角色
 
-| 技能 | 什么时候用 | 可以直接发给 Codex 的请求 |
-| --- | --- | --- |
-| [`$vrchat-avatar`](.agents/skills/vrchat-avatar/SKILL.md) | 接手已有角色、确定版本、修改体型、管理性能和追踪 | 用 $vrchat-avatar 只读查看我的工程。找出当前场景实际使用的 Prefab、身体网格、菜单和 FX，告诉我从哪一稿继续。 |
-| [`$vrchat-wardrobe`](.agents/skills/vrchat-wardrobe/SKILL.md) | 制作衣服、鞋袜、材质和可独立穿脱的搭配 | 用 $vrchat-wardrobe 按我的参考设计外套。保留内搭，说明抬臂时肩袖应该在哪里留量。 |
-| [`$vrchat-garment-fit`](.agents/skills/vrchat-garment-fit/SKILL.md) | 用同姿势截面与遮挡图定位穿模 | 用 $vrchat-garment-fit 对照已有的截面和正侧面图，帮我判断袖口那条线来自描边、翻面还是穿插。 |
-| [`$vrchat-menu`](.agents/skills/vrchat-menu/SKILL.md) | 整理轮盘与图标、FX、表情锁和同步参数 | 用 $vrchat-menu 追一下为什么换鞋会把袜子也换掉。保留原有入口，算清需要的同步位，先不改工程。 |
+1. **先在 Unity 里看到一个角色。** 按[安装指南](docs/install.md)装好 Unity Hub、VRChat 支持的编辑器和 Avatars SDK。在 Avatar 工程打开 `VRChat SDK → Samples → Avatar Dynamics Robot Avatar`。这一步不用买模型。要改网格、权重或衣片时，再安装 Blender。
+2. **选适合自己的素体。** [素体寻找指南](docs/base-models.md)提供 BOOTH、Jinxxy 和 VRoid Studio 入口、中日英搜索词及询问作者的模板。先弄清商品是否含本体、衣服下面的网格是否完整，以及允许怎样改造和使用。
+3. **做一个可以撤回的改动。** 跟着[第一件能穿脱的外套](docs/workflow.md)，从 Prefab 或已绑定的 FBX 开始。让袖子跟着手臂走，从菜单穿上外套，脱下时恢复内搭和体表。最后在本机预览。
 
-四个技能可以按需组合。自动取帧需要你自己的已绑定 Prefab、可用的 Unity 编辑器和[额外绘图工具](.agents/skills/vrchat-garment-fit/references/figures.md)。已有 PNG 或 TSV 可以跳过取帧。技能包不含角色模板，也不会自动把角色上传到 VRChat。
+## 给 Codex 的改模提示词
+
+打开要处理的项目，说明目标场景、素材和改动范围。在对话里输入 `$` 选择技能，或直接使用下面的请求。
+
+- **接手工程**　`$vrchat-avatar` 只读查看当前场景。找出角色实际使用的 Prefab、身体网格、菜单和 FX，告诉我从哪一稿继续。
+- **制作衣服**　`$vrchat-wardrobe` 按我的参考设计外套。保留内搭，说明抬臂时肩袖应该在哪里留量。
+- **定位穿模**　`$vrchat-garment-fit` 对照已有的截面和正侧面图，判断袖口那条线来自描边、翻面还是穿插。
+- **调整轮盘**　`$vrchat-menu` 追一下为什么换鞋会把袜子也换掉。保留原有入口，算清需要的同步位，先不改工程。
+
+四个技能可以按需组合。自动取帧需要自己的已绑定 Prefab、可用的 Unity 编辑器和[额外绘图工具](.agents/skills/vrchat-garment-fit/references/figures.md)。已有 PNG 或 TSV 可以跳过取帧。技能包不含角色模板，也不会自动把角色上传到 VRChat。
+
+## 换装与穿模排障
+
+### 为什么只有抬手时袖子会穿模？
+
+先看袖子是否跟手臂一起动。袖子留在原地时，先查衣物骨架和合骨设置。袖子跟着动、只在屈肘中段露出皮肤时，比较肘部的体表和衣物权重，再用[同姿势截面和遮挡图](.agents/skills/vrchat-garment-fit/references/figures.md)看两层在哪儿相交。红色区域只能说明该角度下的遮挡关系。
+
+### 为什么换鞋会把袜子也换掉？
+
+先查选鞋命令是否同时写了袜款，再看动画有没有切换鞋袜共用的父物体。把“只脱鞋”“隐藏鞋袜”“随套装”分别列清，保留用户单独选过的袜子。[换装轮盘实例](.agents/skills/vrchat-menu/references/menu.md#算一次跨页的位宽)给出跨页状态表和排查顺序。
+
+### 表情菜单亮了，为什么衣服没显示？
+
+从当前角色的 Avatar Descriptor 沿菜单、Expression Parameters、FX 过渡和动画片段追到目标对象。简单开关先核对参数名和动画路径。若有 Parameter Driver 转换命令，继续跟到它写入的最终参数。使用 Modular Avatar 时，另看插件合并的控制器。参见[外套开关的录制和接入](docs/workflow.md#3-用同一个开关控制外套和遮挡)。
+
+### VRChat 表情菜单占满 8 格，等于同步参数用完了吗？
+
+两者分别计算。单页 8 格用完可以分子页，256 位同步预算则按实际同步的参数位宽计算。同一参数在两页出现只算一份，但必须能表示两页使用的所有值。参见[轮盘与同步预算](.agents/skills/vrchat-menu/references/menu.md#预算不够时先找谁在写)。
 
 ## 素材放在哪里
 
@@ -67,15 +91,13 @@ local/
 
 单独安装技能不会改写现有项目的素材管理规则。Git 忽略规则也不控制在线助手的数据访问。请按素材许可决定能提供哪些文件，公开反馈时仅附脱敏的步骤和必要文字。
 
-## English
+## VRChat avatar modding with Codex
 
-Weave is a collection of four **VRChat avatar creation skills for Codex**. Use them to plan Blender edits, fit outfits to a rigged character, investigate clothing clipping in Unity, and build VRChat Expressions Menus with FX Animator, face tracking and parameter sync. The step-by-step guides are in Chinese. Bring your own licensed assets. No avatars, base meshes, textures or third-party SDKs are bundled.
+The [English quickstart](docs/en.md) includes installation, four copyable prompts, and examples for Blender outfit fitting, clothing clipping in Unity and VRChat Expressions Menu toggles. Start with the free SDK sample or use your own licensed avatar.
 
-Run `npx skills add TheSatchel/Weave --list` to browse the skills. Choose [avatar setup](.agents/skills/vrchat-avatar/SKILL.md), [outfit design](.agents/skills/vrchat-wardrobe/SKILL.md), [garment fitting](.agents/skills/vrchat-garment-fit/SKILL.md) or [Expressions Menu design](.agents/skills/vrchat-menu/SKILL.md). See the [license](LICENSE) for use restrictions.
+## VRChat アバター改変と着せ替え
 
-## 日本語
-
-Weave は VRChat アバターの制作・改変に使える Codex 向けのスキル集です。Blender での衣装制作、Unity での着せ替え、衣装の貫通対策、表情メニューと同期パラメーターの設定を扱います。ガイド本文は中国語です。アバターや素体は同梱していません。
+[日本語ガイド](docs/ja.md)では、Codex スキルの導入から、Blender での衣装制作、Unity での貫通対策、表情メニューの設定まで、日本語の依頼例とともに紹介します。
 
 ## 许可
 

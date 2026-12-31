@@ -1,10 +1,12 @@
 ---
 name: vrchat-avatar
-description: Create and refine VRChat avatars in Blender and Unity with Codex. 制作与维护 VRChat 角色，研究同类模型的部件做法，按原画和选定稿局部返修。适用于跨对话接续、共享素体与稿次管理、可拆件和体表连续性、性能增量、菜单与追踪组合输入。
+description: Use for VRChat avatar setup and modding in Blender and Unity. Trace active Prefabs, rigs, and scene overrides before editing. 用于素体选型、角色改模、版本接续、性能和追踪。アバター改変と素体選び。
 license: MITNC-1.0
 ---
 
-# VRChat 角色制作
+# VRChat 角色制作与改模
+
+[Weave](https://github.com/TheSatchel/Weave#安装技能包) · [English](https://github.com/TheSatchel/Weave/blob/main/docs/en.md) · [日本語](https://github.com/TheSatchel/Weave/blob/main/docs/ja.md)
 
 审美和选稿由用户决定。先读[协作说明](https://github.com/TheSatchel/Weave/blob/main/AGENTS.md)、本次要求和对应参考。新项目从[安装](https://github.com/TheSatchel/Weave/blob/main/docs/install.md)、[素体选型](https://github.com/TheSatchel/Weave/blob/main/docs/base-models.md)与[首件外套](https://github.com/TheSatchel/Weave/blob/main/docs/workflow.md)开始。已有角色保留选定的比例、神态、材质、动作与默认项。涉及未定的审美取舍时，给出同条件对照、可见差异与工程代价，保留原版供用户选择。
 

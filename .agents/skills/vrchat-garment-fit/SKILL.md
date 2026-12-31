@@ -1,10 +1,12 @@
 ---
 name: vrchat-garment-fit
-description: Diagnose VRChat clothing clipping with Unity mesh cross sections and depth views. 用 Unity 在固定姿势下导出 VRChat 体表与服装截面、深度遮挡图和同机位对照。适用于排查穿模、接缝、抬臂露出、内外层挤压和候选网格贴合问题。
+description: Diagnose VRChat outfit clipping in Unity. Compare skinned meshes, cross sections and depth views at the same pose. 用于定位袖口穿模、衣层相交和描边误判。衣装の貫通対策。
 license: MITNC-1.0
 ---
 
-# 服装贴合工序
+# VRChat 服装贴合与穿模排查
+
+[Weave](https://github.com/TheSatchel/Weave#安装技能包) · [English](https://github.com/TheSatchel/Weave/blob/main/docs/en.md) · [日本語](https://github.com/TheSatchel/Weave/blob/main/docs/ja.md)
 
 先确认角色版本、部件、动作和穿法。按穿着者左右把问题定位到实际渲染器和相邻衣层。区分场景实例、Prefab 默认值、菜单运行状态和当前候选。只有截图时可以指出疑点，真实截面需要三维网格或该姿势下的线段数据。
 

@@ -1,4 +1,4 @@
 interface:
-  display_name: "VRChat 角色制作"
-  short_description: "研究 VRChat 角色部件做法，按选定稿制作和返修，管理性能与组合输入"
+  display_name: "VRChat 角色制作与改模"
+  short_description: "在 Blender 和 Unity 中定位素体、骨架和 Prefab，管理版本与性能"
   default_prompt: "用 $vrchat-avatar 从我指定的稿次和实际场景接续，结构不清时先研究同类模型，补全指定部件并保留完整素体和已选特征，兼顾体表连续性、性能增量和组合输入，审美取舍由我决定。"

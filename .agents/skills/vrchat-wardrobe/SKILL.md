@@ -1,10 +1,12 @@
 ---
 name: vrchat-wardrobe
-description: Design VRChat outfits, layers, materials and wardrobe toggles. 为 VRChat 角色设计、制作和返修衣物与配件。用于从参考图提取版型、几何和材质细节，处理叠穿、袖口、鞋袜、动态、换装开关和选稿对照。
+description: Design VRChat outfits in Blender from reference images. Use for garment construction, layered clothing, weights and materials. 用于衣服版型、鞋袜、叠穿和独立换装。衣装制作と着せ替え。
 license: MITNC-1.0
 ---
 
-# 服装设计与换装
+# VRChat 服装设计与换装
+
+[Weave](https://github.com/TheSatchel/Weave#安装技能包) · [English](https://github.com/TheSatchel/Weave/blob/main/docs/en.md) · [日本語](https://github.com/TheSatchel/Weave/blob/main/docs/ja.md)
 
 先按[角色制作方法](https://github.com/TheSatchel/Weave/blob/main/.agents/skills/vrchat-avatar/SKILL.md)定位素体版本、选定稿、绑定和要保留的功能。找不到素材时读[素体选型](https://github.com/TheSatchel/Weave/blob/main/docs/base-models.md)。首次接入开关可参考[外套示例](https://github.com/TheSatchel/Weave/blob/main/docs/workflow.md)。
 
