@@ -1,6 +1,6 @@
 # Weave — VRChat avatar skills for Codex
 
-[简体中文](../README.md) · English · [日本語](ja.md)
+[简体中文](../README.md) · English · [日本語](ja.md) · [Browse on skills.sh](https://www.skills.sh/thesatchel/weave) · [Download skills ZIP](https://github.com/TheSatchel/Weave/releases/latest/download/Weave-Codex-Skills.zip)
 
 Weave helps you fit clothing in Blender, diagnose clipping in Unity, and connect outfit toggles to a VRChat Expressions Menu. Start with the free SDK sample or bring your own licensed avatar. The four skills work independently.
 

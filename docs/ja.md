@@ -1,6 +1,6 @@
 # Weave で始める VRChat アバター改変
 
-[简体中文](../README.md) · [English](en.md) · 日本語
+[简体中文](../README.md) · [English](en.md) · 日本語 · [skills.sh で見る](https://www.skills.sh/thesatchel/weave) · [スキル一式をダウンロード](https://github.com/TheSatchel/Weave/releases/latest/download/Weave-Codex-Skills.zip)
 
 Weave は、VRChat アバターの制作や改変に使える 4 つの Codex スキルをまとめたものです。Blender で衣装を作るときも、Unity で衣装の貫通を調べたり、表情メニューに着せ替えスイッチを追加したりするときも、必要なスキルだけを選んで使えます。アバターや素体は同梱していません。
 

@@ -2,7 +2,7 @@
 
 **VRChat 改模与角色制作技能包 · VRChat Avatar Skills for Codex**
 
-简体中文 · [English quickstart](docs/en.md) · [日本語ガイド](docs/ja.md)
+简体中文 · [English quickstart](docs/en.md) · [日本語ガイド](docs/ja.md) · [skills.sh](https://www.skills.sh/thesatchel/weave) · [下载技能包 ZIP](https://github.com/TheSatchel/Weave/releases/latest/download/Weave-Codex-Skills.zip)
 
 Weave 提供四个可独立安装的 Agent Skills。用 Codex 接手已有的 VRChat Avatar，在 Blender 里制作衣服，在 Unity 里排查穿模，接上换装轮盘、表情菜单和面捕。手工制作也可以直接跟着教程做。
 
@@ -12,7 +12,7 @@ Weave 提供四个可独立安装的 Agent Skills。用 Codex 接手已有的 VR
 
 ## 安装技能包
 
-**直接下载**　从 [GitHub Releases](https://github.com/TheSatchel/Weave/releases/latest) 的 Assets 下载 `Weave-Codex-Skills.zip`。解压后把需要的 `vrchat-*` 文件夹放进项目的 `.agents/skills/`，例如 `.agents/skills/vrchat-menu/SKILL.md`。已有同名技能时先保留自己的修改。手动安装无需 npm。
+**手动安装**　下载 [Weave-Codex-Skills.zip](https://github.com/TheSatchel/Weave/releases/latest/download/Weave-Codex-Skills.zip)，解压后把需要的 `vrchat-*` 文件夹放进项目的 `.agents/skills/`，例如 `.agents/skills/vrchat-menu/SKILL.md`。已有同名技能时先保留自己的修改。手动安装无需 npm。
 
 ### 使用 Skills CLI
 
@@ -22,7 +22,7 @@ Weave 提供四个可独立安装的 Agent Skills。用 Codex 接手已有的 VR
 npx skills add TheSatchel/Weave --skill "*" -a codex
 ```
 
-只想浏览清单时运行 `npx skills add TheSatchel/Weave --list`。也可以从下表选一条 [Skills CLI 命令](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)单独安装。
+在 [skills.sh](https://www.skills.sh/thesatchel/weave) 查看四个技能，或运行 `npx skills add TheSatchel/Weave --list` 浏览清单。只需要一个技能时，用下表对应的 [Skills CLI 命令](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)。
 
 | 想解决的问题 | 单项安装命令 |
 | --- | --- |
