@@ -1,6 +1,6 @@
 # 从 Unity 取帧，画服装截面与遮挡图
 
-已有图片时直接拼图，已有线段表时直接绘图。只有需要新的姿势、切面或机位才打开 Unity。下面的命令从 **AvatarWeave 仓库根目录** 执行。若单独安装技能，把 `.agents/skills/vrchat-garment-fit` 换成实际技能目录，并在仓库外保存私人资料。
+已有图片时直接拼图，已有线段表时直接绘图。只有需要新的姿势、切面或机位才打开 Unity。下面的命令从 **weave 仓库根目录** 执行。若单独安装技能，把 `.agents/skills/vrchat-garment-fit` 换成实际技能目录，并在仓库外保存私人资料。
 
 | 手上的输入 | 入口 | 需要安装 |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ mkdir -p local
 cp -i .agents/skills/vrchat-garment-fit/references/profile.example.json local/fit-shirt.json
 ```
 
-已有工作配置就保留它，另开新文件。示例使用常见的系统字体路径。如果文字显示为方框，用 `--font` 指向本机支持中文的字体文件。Unity 版本见工程的 `ProjectSettings/ProjectVersion.txt`。安装见[环境指南](https://github.com/TheSatchel/AvatarWeave/blob/main/docs/install.md)。
+已有工作配置就保留它，另开新文件。示例使用常见的系统字体路径。如果文字显示为方框，用 `--font` 指向本机支持中文的字体文件。Unity 版本见工程的 `ProjectSettings/ProjectVersion.txt`。安装见[环境指南](https://github.com/TheSatchel/weave/blob/main/docs/install.md)。
 
 ## 2. 把示例改成自己的取景配置
 

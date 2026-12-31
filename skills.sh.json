@@ -1,0 +1,15 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "VRChat Avatars & Expressions · 角色与轮盘",
+      "description": "Plan Blender and Unity edits, build VRChat Expressions Menus and manage FX, face tracking and synced parameters.",
+      "skills": ["vrchat-avatar", "vrchat-menu"]
+    },
+    {
+      "title": "VRChat Outfits & Fitting · 服装与贴合",
+      "description": "Design layered outfits and diagnose clipping with Unity cross sections and depth views.",
+      "skills": ["vrchat-wardrobe", "vrchat-garment-fit"]
+    }
+  ]
+}
