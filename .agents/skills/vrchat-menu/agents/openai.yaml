@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRChat 轮盘与参数"
+  short_description: "从轮盘入口追到 FX，整理图标、换装、表情、面捕与同步位预算"
+  default_prompt: "用 $vrchat-menu 从当前场景实际引用的菜单、参数与 FX 开始，说明常用入口、互斥与恢复、参数位宽和远端效果。先保留现有功能，指出仍需选择的取舍。"

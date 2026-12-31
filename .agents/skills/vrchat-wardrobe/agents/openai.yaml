@@ -1,0 +1,4 @@
+interface:
+  display_name: "VRChat 服装设计与换装"
+  short_description: "按参考处理服装版型、材质、层次与开关，保留原骨架和独立穿法"
+  default_prompt: "用 $vrchat-wardrobe 对照我选定的素体、衣物与参考，说明版型、接缝、受力和切换关系，保留其他已选设计，给出同机位对照方案。"

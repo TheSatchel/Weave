@@ -1,0 +1,28 @@
+{
+  "prefab": "Assets/Example/Avatar.prefab",
+  "body": "Body",
+  "garment": "Wardrobe/Shirt",
+  "outer": "",
+  "masks": [],
+  "tuckShape": "",
+  "centerMm": {"x": 0, "y": 1200, "z": 0},
+  "widthMm": 700,
+  "width": 1200,
+  "height": 960,
+  "minMm": {"x": -300, "y": 950, "z": -220},
+  "maxMm": {"x": 300, "y": 1450, "z": 220},
+  "sections": [
+    {"axis": "Y", "planesMm": [1000, 1080, 1160, 1240, 1320, 1400]},
+    {"axis": "X", "planesMm": [-150, -90, -30, 30, 90, 150]}
+  ],
+  "poses": [
+    {"name": "原姿势", "joints": []}
+  ],
+  "views": [
+    {"name": "正面", "pose": "原姿势", "yaw": 0, "pitch": 0},
+    {"name": "侧面", "pose": "原姿势", "yaw": 90, "pitch": 0},
+    {"name": "背面", "pose": "原姿势", "yaw": 180, "pitch": 0},
+    {"name": "斜上方", "pose": "原姿势", "yaw": 45, "pitch": 15}
+  ],
+  "motionView": {"name": "动作", "pose": "原姿势", "yaw": 45, "pitch": 0}
+}

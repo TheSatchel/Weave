@@ -1,0 +1,27 @@
+# 本仓库只收录工作流源码、公开指南和示例配置。
+# 素体、工程、临时稿、截图、日志与私有配置放在仓库外或 local/。
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/LICENSE
+!/NOTICE.md
+!/docs/
+!/docs/*.md
+!/.agents/
+!/.agents/skills/
+!/.agents/skills/*/
+!/.agents/skills/*/SKILL.md
+!/.agents/skills/*/LICENSE
+!/.agents/skills/*/agents/
+!/.agents/skills/*/agents/openai.yaml
+!/.agents/skills/*/references/
+!/.agents/skills/*/references/*.md
+!/.agents/skills/vrchat-garment-fit/references/profile.example.json
+!/.agents/skills/vrchat-garment-fit/scripts/
+!/.agents/skills/vrchat-garment-fit/scripts/*.py
+!/.agents/skills/vrchat-garment-fit/scripts/Unity/
+!/.agents/skills/vrchat-garment-fit/scripts/Unity/*.shader
+!/.agents/skills/vrchat-garment-fit/scripts/Unity/Editor/
+!/.agents/skills/vrchat-garment-fit/scripts/Unity/Editor/*.cs
+/local/
