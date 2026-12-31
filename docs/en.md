@@ -8,11 +8,15 @@ Weave helps you fit clothing in Blender, diagnose clipping in Unity, and connect
 
 For a manual install, download `Weave-Codex-Skills.zip` from the [latest release](https://github.com/TheSatchel/Weave/releases/latest). Copy the desired `vrchat-*` folders into your project's `.agents/skills/` directory. For example, the menu skill should be at `.agents/skills/vrchat-menu/SKILL.md`. Save any local changes before replacing an existing skill.
 
-With [Node.js and npm](https://nodejs.org/) installed, open a terminal in the project where you use Codex. To install all four skills, run
+Each skill in the v0.1.1 ZIP includes its license. The referenced [NOTICE.md](https://github.com/TheSatchel/Weave/blob/v0.1.1/NOTICE.md) lives at the root of the full source archive. The skills ZIP does not include Weave's `.gitignore`.
+
+For the CLI, install [Git](https://git-scm.com/downloads) and [Node.js](https://nodejs.org/) with npm and npx. [Skills CLI 1.13.1](https://registry.npmjs.org/skills/1.13.1) requires Node.js 22.20.0 or later. Open a terminal in your project root to install all four skills from the default branch.
 
 ```sh
 npx skills add TheSatchel/Weave --skill "*" -a codex
 ```
+
+To match the v0.1.1 ZIP, use `npx skills@1.13.1 add TheSatchel/Weave@v0.1.1 --skill "*" -a codex` instead.
 
 For just the menu skill, use `npx skills add TheSatchel/Weave --skill vrchat-menu -a codex`. To browse before installing, use `npx skills add TheSatchel/Weave --list`.
 
@@ -51,4 +55,4 @@ See [your first removable coat](workflow.md) and [menu states and parameter sync
 
 ## Privacy and license
 
-Keep assets, captures and logs outside this repository or under its ignored `local/` directory. Git ignore rules do not control what an online assistant can access. Check asset permissions before sharing files. Weave bundles no models, textures or SDKs. [MITNC-1.0](../LICENSE) restricts certain parties and uses. Third-party assets retain their own [terms](../NOTICE.md).
+Only the full Weave repository includes an ignore rule for `local/`. If you installed individual skills, run the capture examples in a private directory outside your repository and replace the skill path with its actual location. Keep models, captures and logs private. Git ignore rules do not control what an online assistant can access. Check asset permissions before sharing files. Weave bundles no models, textures or SDKs. [MITNC-1.0](../LICENSE) restricts certain parties and uses. Third-party assets retain their own [terms](../NOTICE.md).

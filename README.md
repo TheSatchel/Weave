@@ -14,13 +14,17 @@ Weave 提供四个可独立安装的 Agent Skills。用 Codex 接手已有的 VR
 
 **手动安装**　下载 [Weave-Codex-Skills.zip](https://github.com/TheSatchel/Weave/releases/latest/download/Weave-Codex-Skills.zip)，解压后把需要的 `vrchat-*` 文件夹放进项目的 `.agents/skills/`，例如 `.agents/skills/vrchat-menu/SKILL.md`。已有同名技能时先保留自己的修改。手动安装无需 npm。
 
+v0.1.1 的技能 ZIP 内每个技能都有 `LICENSE`。许可提及的 [NOTICE.md](https://github.com/TheSatchel/Weave/blob/v0.1.1/NOTICE.md) 在完整源码根目录。单独安装不会带入仓库的 `.gitignore`。使用取帧示例前，请在仓库外的私有目录操作，把命令中的技能目录换成实际安装路径，避免把 `local/` 下的模型和输出提交到宿主项目。
+
 ### 使用 Skills CLI
 
-装好 [Node.js 和 npm](https://nodejs.org/) 后，在使用 Codex 的项目根目录打开终端，运行以下命令安装四个技能。
+准备 [Git](https://git-scm.com/downloads) 和带 npm、npx 的 [Node.js](https://nodejs.org/)。[Skills CLI 1.13.1](https://registry.npmjs.org/skills/1.13.1) 需要 Node.js 22.20.0 或更高版本。在使用 Codex 的项目根目录打开终端，运行以下命令安装默认分支的四个技能。
 
 ```sh
 npx skills add TheSatchel/Weave --skill "*" -a codex
 ```
+
+要与 v0.1.1 的技能 ZIP 保持一致，改用 `npx skills@1.13.1 add TheSatchel/Weave@v0.1.1 --skill "*" -a codex`。
 
 在 [skills.sh](https://www.skills.sh/thesatchel/weave) 查看四个技能，或运行 `npx skills add TheSatchel/Weave --list` 浏览清单。只需要一个技能时，用下表对应的 [Skills CLI 命令](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)。
 

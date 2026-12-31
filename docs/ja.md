@@ -8,13 +8,17 @@ Weave は、VRChat アバターの制作や改変に使える 4 つの Codex ス
 
 手動で導入する場合は、[最新版のリリースページ](https://github.com/TheSatchel/Weave/releases/latest)から `Weave-Codex-Skills.zip` をダウンロードします。展開して、必要な `vrchat-*` フォルダーをプロジェクトの `.agents/skills/` にコピーしてください。表情メニューの場合は `.agents/skills/vrchat-menu/SKILL.md` という配置になります。同名のスキルを編集している場合は、上書きする前にバックアップを取ってください。
 
+v0.1.1 のスキル ZIP には、各スキルの `LICENSE` が含まれています。ライセンスに記載されている [NOTICE.md](https://github.com/TheSatchel/Weave/blob/v0.1.1/NOTICE.md) は、ソースコード一式のルートにあります。
+
 ### コマンドで導入する場合
 
-[Node.js と npm](https://nodejs.org/) を用意し、作業するプロジェクトのルートでターミナルを開きます。4 つすべてを導入するには、次のコマンドを実行します。
+[Git](https://git-scm.com/downloads) と npm・npx を含む [Node.js](https://nodejs.org/) を用意します。[Skills CLI 1.13.1](https://registry.npmjs.org/skills/1.13.1) には Node.js 22.20.0 以上が必要です。プロジェクトのルートでターミナルを開き、次のコマンドで既定のブランチから 4 つのスキルを導入します。
 
 ```sh
 npx skills add TheSatchel/Weave --skill "*" -a codex
 ```
+
+v0.1.1 の ZIP と同じ内容を導入する場合は、代わりに `npx skills@1.13.1 add TheSatchel/Weave@v0.1.1 --skill "*" -a codex` を実行してください。
 
 表情メニューのスキルだけを使う場合は、こちらを実行します。
 
@@ -56,6 +60,6 @@ Codex で対象のプロジェクトを開き、チャット欄に `$` を入力
 
 ## 素材の取り扱いとライセンス
 
-購入した素材、Unity プロジェクト、画像、ログはリポジトリの外か、Weave 一式を展開した場合はその中の `local/` に保管してください。Git の除外設定は外部サービスへの送信を防ぐものではありません。オンラインで扱えるデータの範囲は素材ごとの利用規約に従ってください。
+スキル単体には Weave の `.gitignore` が含まれません。撮影コマンドの例はリポジトリ外の非公開フォルダーで実行し、スキルのパスを実際のインストール先に置き換えてください。購入した素材、Unity プロジェクト、画像、ログはリポジトリの外か、Weave 一式を展開した場合はその中の `local/` に保管してください。Git の除外設定は外部サービスへの送信を防ぐものではありません。オンラインで扱えるデータの範囲は素材ごとの利用規約に従ってください。
 
 Weave のオリジナルのコードと文書には [MITNC-1.0](../LICENSE) が適用され、第 2 条で特定の利用者と用途に制限があります。詳しくは[素材と第三者の権利について](../NOTICE.md)をご覧ください。リンク先の詳しい手順は中国語です。
