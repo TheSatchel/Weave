@@ -1,8 +1,8 @@
-# weave
+# Weave
 
 **VRChat 角色制作技能包 · VRChat Avatar Skills for Codex**
 
-从一份可编辑的素体出发，在 Blender 里做衣服，到 Unity 里接上换装轮盘、表情和面捕。weave 提供四个可以单独使用的 Agent Skills、中文入门教程和本地服装贴合工具。只想手工制作也可以直接读教程。
+从一份可编辑的素体出发，在 Blender 里做衣服，到 Unity 里接上换装轮盘、表情和面捕。Weave 提供四个可以单独使用的 Agent Skills、中文入门教程和本地服装贴合工具。只想手工制作也可以直接读教程。
 
 [安装技能包](#安装技能包) · [安装环境](docs/install.md) · [寻找素体](docs/base-models.md) · [做第一件外套](docs/workflow.md) · [轮盘与同步](.agents/skills/vrchat-menu/references/menu.md) · [服装截面图](.agents/skills/vrchat-garment-fit/references/figures.md)
 
@@ -21,23 +21,23 @@
 装有 [Node.js 和 npm](https://nodejs.org/) 时，在目标项目根目录打开终端。用 [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) 安装四个技能到当前项目。
 
 ```sh
-npx skills add TheSatchel/weave --skill "*" -a codex
+npx skills add TheSatchel/Weave --skill "*" -a codex
 ```
 
 只想先看清单，或只需要轮盘技能，可以分别使用下面两条命令。
 
 ```sh
-npx skills add TheSatchel/weave --list
-npx skills add TheSatchel/weave --skill vrchat-menu -a codex
+npx skills add TheSatchel/Weave --list
+npx skills add TheSatchel/Weave --skill vrchat-menu -a codex
 ```
 
 ### 下载完整工作流
 
-想把指南、示例和工具一起留在本机，可以从[版本发布页](https://github.com/TheSatchel/weave/releases)选择固定版本，也可以[下载主分支 ZIP](https://github.com/TheSatchel/weave/archive/refs/heads/main.zip)并解压，或用 Git 克隆。
+想把指南、示例和工具一起留在本机，可以从[版本发布页](https://github.com/TheSatchel/Weave/releases)选择固定版本，也可以[下载主分支 ZIP](https://github.com/TheSatchel/Weave/archive/refs/heads/main.zip)并解压，或用 Git 克隆。
 
 ```sh
-git clone https://github.com/TheSatchel/weave.git
-cd weave
+git clone https://github.com/TheSatchel/Weave.git
+cd Weave
 ```
 
 用 [Codex](https://developers.openai.com/codex/quickstart/) 打开包含本页和 `.agents/` 的目录。按 [Codex Skills 说明](https://developers.openai.com/codex/skills/)使用项目技能，在对话中输入 `$` 选择。完整仓库已包含四个技能，无需再执行安装命令。Unity Hub 打开的则是你自己的 Unity 工程。
@@ -69,13 +69,13 @@ local/
 
 ## English
 
-weave is a collection of four **VRChat avatar creation skills for Codex**. Use them to plan Blender edits, fit outfits to a rigged character, investigate clothing clipping in Unity, and build VRChat Expressions Menus with FX Animator, face tracking and parameter sync. The step-by-step guides are in Chinese. Bring your own licensed assets. No avatars, base meshes, textures or third-party SDKs are bundled.
+Weave is a collection of four **VRChat avatar creation skills for Codex**. Use them to plan Blender edits, fit outfits to a rigged character, investigate clothing clipping in Unity, and build VRChat Expressions Menus with FX Animator, face tracking and parameter sync. The step-by-step guides are in Chinese. Bring your own licensed assets. No avatars, base meshes, textures or third-party SDKs are bundled.
 
-Run `npx skills add TheSatchel/weave --list` to browse the skills. Choose [avatar setup](.agents/skills/vrchat-avatar/SKILL.md), [outfit design](.agents/skills/vrchat-wardrobe/SKILL.md), [garment fitting](.agents/skills/vrchat-garment-fit/SKILL.md) or [Expressions Menu design](.agents/skills/vrchat-menu/SKILL.md). See the [license](LICENSE) for use restrictions.
+Run `npx skills add TheSatchel/Weave --list` to browse the skills. Choose [avatar setup](.agents/skills/vrchat-avatar/SKILL.md), [outfit design](.agents/skills/vrchat-wardrobe/SKILL.md), [garment fitting](.agents/skills/vrchat-garment-fit/SKILL.md) or [Expressions Menu design](.agents/skills/vrchat-menu/SKILL.md). See the [license](LICENSE) for use restrictions.
 
 ## 日本語
 
-weave は VRChat アバターの制作・改変に使える Codex 向けのスキル集です。Blender での衣装制作、Unity での着せ替え、衣装の貫通対策、表情メニューと同期パラメーターの設定を扱います。ガイド本文は中国語です。アバターや素体は同梱していません。
+Weave は VRChat アバターの制作・改変に使える Codex 向けのスキル集です。Blender での衣装制作、Unity での着せ替え、衣装の貫通対策、表情メニューと同期パラメーターの設定を扱います。ガイド本文は中国語です。アバターや素体は同梱していません。
 
 ## 许可
 

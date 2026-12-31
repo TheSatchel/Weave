@@ -6,7 +6,7 @@ license: MITNC-1.0
 
 # VRChat 角色制作
 
-审美和选稿由用户决定。先读[协作说明](https://github.com/TheSatchel/weave/blob/main/AGENTS.md)、本次要求和对应参考。新项目从[安装](https://github.com/TheSatchel/weave/blob/main/docs/install.md)、[素体选型](https://github.com/TheSatchel/weave/blob/main/docs/base-models.md)与[首件外套](https://github.com/TheSatchel/weave/blob/main/docs/workflow.md)开始。已有角色保留选定的比例、神态、材质、动作与默认项。涉及未定的审美取舍时，给出同条件对照、可见差异与工程代价，保留原版供用户选择。
+审美和选稿由用户决定。先读[协作说明](https://github.com/TheSatchel/Weave/blob/main/AGENTS.md)、本次要求和对应参考。新项目从[安装](https://github.com/TheSatchel/Weave/blob/main/docs/install.md)、[素体选型](https://github.com/TheSatchel/Weave/blob/main/docs/base-models.md)与[首件外套](https://github.com/TheSatchel/Weave/blob/main/docs/workflow.md)开始。已有角色保留选定的比例、神态、材质、动作与默认项。涉及未定的审美取舍时，给出同条件对照、可见差异与工程代价，保留原版供用户选择。
 
 按任务涉及的部分工作。只读复盘使用已有文件、画面和运行记录。以下描述工程处理方法，不改变项目对构建、运行、校验和测试的授权要求。
 
@@ -23,7 +23,7 @@ license: MITNC-1.0
 - 共享素体按作者或系列、实际版本、包内源文件、使用的网格和骨架定位。区分原角色 FBX、独立素体导出和角色改体。换版时先确认顶点数量与顺序、绑定姿势、骨名和形态键对应关系，再决定能否沿用旧权重、衣片索引和动画。两个版本即使同名也分别保留。只借尺寸时不引入原角色控制器。
 - 大改保留可回退的基准和对应入口，优先复用固定提交与已有源件备份，避免复制 Unity 缓存。并行制作使用同版素体和清楚的接合位置。撤回局部时，只撤回本次改动及配套的形态键、动画和控制，保留其他已选修改。区分替换默认款、增加可选款和弃用旧款。
 - 从同一份完整交付取工程、包和实拍。组件沿用旧稿时保留各自真实版本。对照图按角色、稿次和状态固定路径，已发链接不覆盖。反馈时注明画面来自设定图、Blender、Unity、网页还是客户端。
-- 角色文件放在仓库外或本机 `local/`。移交前按[素材说明](https://github.com/TheSatchel/weave/blob/main/NOTICE.md)确认范围，保留必要的依赖版本、许可证和相对路径，排除缓存、登录信息和本地工具链。需要接收方自行安装的插件列出来源。使用 Git LFS 时区分指针和实体文件。
+- 角色文件放在仓库外或本机 `local/`。移交前按[素材说明](https://github.com/TheSatchel/Weave/blob/main/NOTICE.md)确认范围，保留必要的依赖版本、许可证和相对路径，排除缓存、登录信息和本地工具链。需要接收方自行安装的插件列出来源。使用 Git LFS 时区分指针和实体文件。
 
 ## 参考与部件研究
 
@@ -72,7 +72,7 @@ license: MITNC-1.0
 
 静止时已有断层，先查相邻截面、法线和重复表面。只在动作中出现，查骨轴、权重过渡、形态键与约束。仅导入 Unity 后异常，先对照同稿网格的顶点、索引、绑定姿势及预制体引用。不要为隐藏穿插永久削掉单穿时需要的体表。对照实拍固定镜头、光照和姿势，单独标明本轮改变的条件。
 
-用户要求的主褶和裁片按[服装设计](https://github.com/TheSatchel/weave/blob/main/.agents/skills/vrchat-wardrobe/SKILL.md)处理，指定烘焙的浅纹理保持原版型。区分缝合边、受力点和自由边，观察静止垂坠、起步、急停与回弹。局部贴合可参照[服装贴合工序](https://github.com/TheSatchel/weave/blob/main/.agents/skills/vrchat-garment-fit/SKILL.md)，沿用同姿势的素体、内层和外层截面，区分自交、真实穿插与描边。单件候选和整套接入分别说明。
+用户要求的主褶和裁片按[服装设计](https://github.com/TheSatchel/Weave/blob/main/.agents/skills/vrchat-wardrobe/SKILL.md)处理，指定烘焙的浅纹理保持原版型。区分缝合边、受力点和自由边，观察静止垂坠、起步、急停与回弹。局部贴合可参照[服装贴合工序](https://github.com/TheSatchel/Weave/blob/main/.agents/skills/vrchat-garment-fit/SKILL.md)，沿用同姿势的素体、内层和外层截面，区分自交、真实穿插与描边。单件候选和整套接入分别说明。
 
 ## 管理模型性能
 
@@ -88,7 +88,7 @@ license: MITNC-1.0
 
 ## 处理组合输入
 
-从实际 Avatar Descriptor、菜单、参数、动画层和绑定路径追到最终写入的对象。控件选型、分页、图标与预算见[轮盘实例与排障](https://github.com/TheSatchel/weave/blob/main/.agents/skills/vrchat-menu/references/menu.md)。对共用通道写清输入来源、默认值、混合方式、控制权和退出条件。沿用用户指定的独立开关与叠加关系。尚未明确的优先级不能擅自写死。
+从实际 Avatar Descriptor、菜单、参数、动画层和绑定路径追到最终写入的对象。控件选型、分页、图标与预算见[轮盘实例与排障](https://github.com/TheSatchel/Weave/blob/main/.agents/skills/vrchat-menu/references/menu.md)。对共用通道写清输入来源、默认值、混合方式、控制权和退出条件。沿用用户指定的独立开关与叠加关系。尚未明确的优先级不能擅自写死。
 
 - 新增控制前，从该场景实际绑定的 Expression Parameters 读取类型、位宽、默认值、保存及同步标记。分别记录条目数、同步占用和剩余位数，按资产声明统计，不按菜单按钮数量重复计费。与 SDK 结果分开注明来源。满额时先看能否复用互斥状态或将瞬时命令留在本地，不能擅自取消他人应见的最终状态。
 - 扩展离散参数时单独核对可编码范围、已用值、保留值和可复用的空位。把默认、关闭、恢复和旧存档的取值也算进去。菜单没列出的值可能仍由动画或外部输入写入。超出范围时注明扩位要多占多少同步位，别把参数内部的空位当成全局余量。

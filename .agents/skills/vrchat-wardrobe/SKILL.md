@@ -6,7 +6,7 @@ license: MITNC-1.0
 
 # 服装设计与换装
 
-先按[角色制作方法](https://github.com/TheSatchel/weave/blob/main/.agents/skills/vrchat-avatar/SKILL.md)定位素体版本、选定稿、绑定和要保留的功能。找不到素材时读[素体选型](https://github.com/TheSatchel/weave/blob/main/docs/base-models.md)。首次接入开关可参考[外套示例](https://github.com/TheSatchel/weave/blob/main/docs/workflow.md)。
+先按[角色制作方法](https://github.com/TheSatchel/Weave/blob/main/.agents/skills/vrchat-avatar/SKILL.md)定位素体版本、选定稿、绑定和要保留的功能。找不到素材时读[素体选型](https://github.com/TheSatchel/Weave/blob/main/docs/base-models.md)。首次接入开关可参考[外套示例](https://github.com/TheSatchel/Weave/blob/main/docs/workflow.md)。
 
 ## 从参考读出结构
 
@@ -44,4 +44,4 @@ license: MITNC-1.0
 
 ## 返修与交接
 
-先看用户指出的局部，再看整身、反方向和实际搭配。分不清是描边、穿插还是布片自交时，用[贴合工序](https://github.com/TheSatchel/weave/blob/main/.agents/skills/vrchat-garment-fit/SKILL.md)对照同一姿势的单品、截面与遮挡。一次集中修改一个因素或一组相接的边。保留旧稿，说明哪些修改仍是候选、哪些已经接入，分别记录新增网格、材质和同步参数的成本。
+先看用户指出的局部，再看整身、反方向和实际搭配。分不清是描边、穿插还是布片自交时，用[贴合工序](https://github.com/TheSatchel/Weave/blob/main/.agents/skills/vrchat-garment-fit/SKILL.md)对照同一姿势的单品、截面与遮挡。一次集中修改一个因素或一组相接的边。保留旧稿，说明哪些修改仍是候选、哪些已经接入，分别记录新增网格、材质和同步参数的成本。

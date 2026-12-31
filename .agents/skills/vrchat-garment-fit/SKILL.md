@@ -10,7 +10,7 @@ license: MITNC-1.0
 
 ## 先选输入
 
-[工具指南](references/figures.md)按已有 PNG、已有 TSV 或 Unity 工程列出依赖与命令。只有重新取帧才需要 Unity。示例配置中的路径和尺寸都是占位值。将工作配置另存到私有目录，按[角色制作方法](https://github.com/TheSatchel/weave/blob/main/.agents/skills/vrchat-avatar/SKILL.md)确认授权和实际绑定。
+[工具指南](references/figures.md)按已有 PNG、已有 TSV 或 Unity 工程列出依赖与命令。只有重新取帧才需要 Unity。示例配置中的路径和尺寸都是占位值。将工作配置另存到私有目录，按[角色制作方法](https://github.com/TheSatchel/Weave/blob/main/.agents/skills/vrchat-avatar/SKILL.md)确认授权和实际绑定。
 
 1. **截面图**　在同一姿势冻结体表、衣物和可选外层。在角色根局部坐标中取六个平面，蓝线为体表，绿线为目标衣物，橙线为外层。对照稿使用同方向、同裁窗、同毫米比例。先用贯穿问题位置的主轴，再用垂直切面排除误读。缺片可能来自开口、裁窗或切面未经过该层。
 2. **遮挡图**　每列固定姿势和机位。依次看原材质配中性体表、清除指定遮挡后的红区、默认遮挡下的红区、目标衣物在外层前的红区。无外层时只有前三行。红区表示沿视线的深度关系，不能用面积推算穿透深度。
@@ -27,7 +27,7 @@ license: MITNC-1.0
 | 移开体表仍有暗线 | 看布片自交、内外层、翻面、法线和描边 | 同角度单品图与灰材质图 |
 | 平滑后出现横线、白缝或破面 | 对照平滑前的分片边界、UV 拆缝和变形 | 原接缝两侧及运动中的轮廓 |
 
-每轮集中处理能解释问题的因素和必须同步的接缝。保留相同灯光、镜头、姿势和参照体。遵循[服装设计与换装](https://github.com/TheSatchel/weave/blob/main/.agents/skills/vrchat-wardrobe/SKILL.md)保留已有材质、开口、体型和切换方式。避免永久削体或放大整件衣物来消除局部穿插。
+每轮集中处理能解释问题的因素和必须同步的接缝。保留相同灯光、镜头、姿势和参照体。遵循[服装设计与换装](https://github.com/TheSatchel/Weave/blob/main/.agents/skills/vrchat-wardrobe/SKILL.md)保留已有材质、开口、体型和切换方式。避免永久削体或放大整件衣物来消除局部穿插。
 
 ## 交付
 
